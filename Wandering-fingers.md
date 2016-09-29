@@ -1,0 +1,1 @@
+This is a project from DZone called Wandering fingers. The project is described on [DZone](https://dzone.com/articles/java-code-challenge-wandering-fingers?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed:%20dzone%2Fjava) pages.
